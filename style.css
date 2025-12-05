@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0f0f15;
+    color: white;
+}
+
+.navbar {
+    width: 100%;
+    padding: 20px 60px;
+    background: #0e0e14;
+    display: flex;
+    justify-content: center;   
+    gap: 50px;                 
+    align-items: center;
+    position: relative;        
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    position: absolute;
+    left: 60px;                
+    font-size: 24px;
+    font-weight: bold;
+    color: #b57cff;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #d8d8d8;
+}
+
+.nav-links li a:hover {
+    color: #b57cff;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 60px;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.hero-text h4 {
+    color: #b57cff;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 {
+    font-size: 50px;
+    color: #b57cff;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    width: 80%;
+    margin-bottom: 20px;
+    color: #cccccc;
+}
+
+.hero-btn {
+    background: #b57cff;
+    padding: 12px 24px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero-image img {
+    width: 420px;
+    border-radius: 10px;
+}
+
+
+.section {
+    padding: 100px 60px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #b57cff;
+}
+
+.section p {
+    width: 70%;
+    margin: 0 auto;
+    color: #cccccc;
+}
+
+
+.skills-grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.skill-card img {
+    width: 100%;          
+    height: 150px;        
+    object-fit: cover;    
+    border-radius: 10px;  
+
+}
+.skill-card {
+    background: #1c1c25;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.skill-card h3 {
+    color: #b57cff;
+    margin-bottom: 10px;
+}
+
+/* CONTACT FORM */
+.contact-form {
+    width: 50%;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    background: #1c1c25;
+    border: 1px solid #333;
+    border-radius: 5px;
+    color: white;
+}
+
+.contact-form button {
+    background: #b57cff;
+    padding: 12px;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
